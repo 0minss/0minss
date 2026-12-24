@@ -74,6 +74,10 @@
 - **[베어링 잔여수명 예측](https://github.com/0minss/Bearing-RUL-Prediction)** · [기술 보고서](https://github.com/0minss/Bearing-RUL-Prediction/blob/main/docs/technical-report.pdf)  
   4채널 진동 신호의 시간·주파수 특징 추출 및 열화 경로 기반 잔여수명 예측 모델 구현.
 
+- **[SURF 사용자 행동 분석](https://github.com/0minss/SURF-Product-Analytics)** · [이벤트 설계](https://github.com/0minss/SURF-Product-Analytics/blob/main/docs/event_taxonomy.md)  
+  TAVE Makers 커뮤니티 앱의 이벤트 로그 설계 및 지표 기준 수립.  
+  Amplitude 데이터 수집·정제 파이프라인과 Streamlit 관리자 대시보드 구현.
+
 - **[어디아파? · 메디럭스 × TAVE 해커톤](https://github.com/0minss/Medilux-TAVE-Hospital-Finder)** · [52초 시연](https://github.com/0minss/Medilux-TAVE-Hospital-Finder/blob/main/materials/demo.mp4)  
   증상 검색 후 주변 병원을 비교할 수 있도록 거리·평점·리뷰 수 기반 추천 기준 설계.
 
