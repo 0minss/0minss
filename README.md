@@ -1,9 +1,21 @@
 ## About Me
 
-- 홍익대학교에서 산업데이터공학을 전공했고, 현재 **고려대학교 의과학과**에서 바이오헬스 AI를 연구하고 있습니다.
-- **AIA 연구실**에서 연속혈당 기록과 임상 데이터를 연결해 저혈당의 발생 시각과 빈도를 분석했습니다.
-- **TAVE Makers**에서는 커뮤니티 서비스 SURF의 로그 설계와 사용자 행동 분석을 맡았습니다.
-- **관심 분야**　의료 시계열 분석 · 분자 특성 예측 · 검색 증강 생성(RAG) · 추천 시스템
+- **Korea University** · `2026.09 ~ Present`  
+  M.S. Student in Medical Bio-Convergence, Department of Biomedical Sciences
+
+- **Hongik University** · `2024.03 ~ 2026.08`  
+  B.S. in Industrial and Data Engineering
+
+### Research Experience
+
+- **[B-ONE Lab](https://higrad.net/laboratory/organizations/561029) · Korea University**  
+  Graduate Researcher in Medical AI  
+  Developing deep learning models to classify abnormal findings on pediatric abdominal X-rays  
+  Evaluating model performance across weight groups using imaging and clinical data
+
+- **[Artificial Intelligence Applications Lab (AIA)](https://sites.google.com/view/aiahongikuniversity) · Hongik University**  
+  [Undergraduate Research Assistant](https://sites.google.com/view/aiahongikuniversity/members/members) under Prof. Yong Oh Lee · `2025.11 ~ 2026.06`  
+  Analyzed continuous glucose monitoring (CGM) data for a dual-LLM project on personalized glucose management
 
 ## Contact
 
@@ -26,6 +38,7 @@
   <img alt="NumPy" src="https://img.shields.io/badge/NumPy-176CA0?style=for-the-badge&amp;logo=numpy&amp;logoColor=white" />
   <img alt="SciPy" src="https://img.shields.io/badge/SciPy-28568F?style=for-the-badge&amp;logo=scipy&amp;logoColor=white" />
   <img alt="scikit-learn" src="https://img.shields.io/badge/scikit--learn-CA6514?style=for-the-badge&amp;logo=scikitlearn&amp;logoColor=white" />
+  <img alt="PyTorch" src="https://img.shields.io/badge/PyTorch-CC482F?style=for-the-badge&amp;logo=pytorch&amp;logoColor=white" />
   <img alt="XGBoost" src="https://img.shields.io/badge/XGBoost-9C4628?style=for-the-badge" />
   <img alt="LightGBM" src="https://img.shields.io/badge/LightGBM-24715D?style=for-the-badge" />
 </p>
@@ -39,28 +52,70 @@
 
 <p align="center"><strong>Visualization &amp; Tools</strong></p>
 <p align="center">
+  <img alt="Tableau" src="https://img.shields.io/badge/Tableau-265781?style=for-the-badge" />
+  <img alt="Excel" src="https://img.shields.io/badge/Excel-1D7246?style=for-the-badge" />
   <img alt="Leaflet" src="https://img.shields.io/badge/Leaflet-357436?style=for-the-badge&amp;logo=leaflet&amp;logoColor=white" />
   <img alt="Jupyter" src="https://img.shields.io/badge/Jupyter-BE501F?style=for-the-badge&amp;logo=jupyter&amp;logoColor=white" />
+  <img alt="VS Code" src="https://img.shields.io/badge/VS_Code-1674B2?style=for-the-badge" />
   <img alt="Git" src="https://img.shields.io/badge/Git-D1412A?style=for-the-badge&amp;logo=git&amp;logoColor=white" />
+  <img alt="Notion" src="https://img.shields.io/badge/Notion-383838?style=for-the-badge&amp;logo=notion&amp;logoColor=white" />
   <img alt="GitHub" src="https://img.shields.io/badge/GitHub-303843?style=for-the-badge&amp;logo=github&amp;logoColor=white" />
 </p>
 
 ## Projects
 
-- **[CGM 기반 저혈당 패턴 분석](https://github.com/0minss/CGM-Hypoglycemia-Analysis)** · [학회 발표](https://github.com/0minss/CGM-Hypoglycemia-Analysis/blob/main/materials/presentation.pdf)  
-  387명의 연속혈당 기록을 분석해 새벽 2~5시에 저혈당 발생률이 높아지는 패턴을 확인했습니다. 비저혈당군과 저혈당 Level 2군의 혈당 변동계수는 **9.06%p** 차이가 났습니다.
+- **[CGM 기반 맞춤형 혈당 관리](https://github.com/0minss/CGM-Hypoglycemia-Analysis)** · [연구 과제](https://sites.google.com/view/aiahongikuniversity/research) · [학회 발표](https://github.com/0minss/CGM-Hypoglycemia-Analysis/blob/main/materials/presentation.pdf)  
+  홍익대 AIA 연구실 학부연구생으로 당뇨 환자 맞춤형 혈당 관리용 듀얼 LLM 개발 과제 참여.  
+  이용오 교수 지도 아래 CGM 시계열 전처리, 저혈당 위험군 정의 및 시간대별 발생 패턴 분석.
 
 - **[분자 구조 기반 hERG 저해율 예측](https://github.com/0minss/hERG-Inhibition-Prediction)** · [실험 설계](https://github.com/0minss/hERG-Inhibition-Prediction/blob/main/docs/experiments.md)  
-  RDKit, Morgan 지문, ChemBERTa를 활용해 12개 특징 조합을 비교하고 회귀 모델을 결합했습니다. 2026 MixUp AI Hackathon Track 2에서 **팀 최종 4위**를 기록했습니다.
+  RDKit, Morgan 지문, ChemBERTa 등 12개 분자 특징 조합 비교 및 회귀 앙상블 설계.
 
 - **[베어링 잔여수명 예측](https://github.com/0minss/Bearing-RUL-Prediction)** · [기술 보고서](https://github.com/0minss/Bearing-RUL-Prediction/blob/main/docs/technical-report.pdf)  
-  4채널 진동 신호에서 특징을 추출하고 열화 경로를 비교해 남은 운전 시간을 예측했습니다. 2026 KSPHM–KIMM 기계 데이터 챌린지 **예선 48팀 중 17위**를 기록했습니다.
+  4채널 진동 신호의 시간·주파수 특징 추출 및 열화 경로 기반 잔여수명 예측 모델 구현.
 
-- **[어디아파? · 증상 검색과 주변 병원 탐색](https://github.com/0minss/Medilux-TAVE-Hospital-Finder)** · [52초 시연](https://github.com/0minss/Medilux-TAVE-Hospital-Finder/blob/main/materials/demo.mp4)  
-  메디럭스 × TAVE 해커톤에서 병원 정렬 기준을 설계했습니다. 소수의 리뷰가 순위를 좌우하지 않도록 평점을 보정한 뒤 이동 거리와 함께 반영했습니다.
+- **[어디아파? · 메디럭스 × TAVE 해커톤](https://github.com/0minss/Medilux-TAVE-Hospital-Finder)** · [52초 시연](https://github.com/0minss/Medilux-TAVE-Hospital-Finder/blob/main/materials/demo.mp4)  
+  증상 검색 후 주변 병원을 비교할 수 있도록 거리·평점·리뷰 수 기반 추천 기준 설계.
 
 - **[디딤 · 청년 맞춤형 자격증 로드맵](https://github.com/0minss/Vulnerable_Groups_RAG)** · [RAG 설계](https://github.com/0minss/Vulnerable_Groups_RAG/blob/main/RAG_PIPELINE.md)  
-  설문 응답과 희망 직무에 맞춰 자격증과 준비 순서를 추천합니다. 추천 근거와 함께 Q-Net 시험 일정, Work24 훈련 과정을 보여줍니다.
+  설문 응답과 희망 직무에 맞는 자격증 추천 로드맵 설계 및 RAG 기반 추천 사유 설명 기능 구현.
 
 - **[안전한 자취방 구하기](https://github.com/0minss/safe_house)** · [주소 검색 코드](https://github.com/0minss/safe_house/blob/main/address.html)  
-  서울의 동별 안전도를 K-means로 분류했습니다. 매물 반경 500m 내 CCTV와 가로등 수 등을 다중회귀 모델에 넣어 오피스텔별 안전 점수를 계산하고 지도에 표시했습니다.
+  K-means 기반 서울시 동별 안전도 분류 및 다중회귀 기반 오피스텔별 안전 점수 지도 구현.
+
+## Activities & Internships
+
+- `2026.08` **고려대학교 B-ONE Lab** · 의료 AI 연구 인턴 시작
+- `2025.09 ~ 2026.08` **TAVE Makers** · 커뮤니티 앱 SURF의 이벤트 로그 설계 및 사용자 행동 분석
+- `2025.04 ~ 2026.06` **홍익대학교 바이오헬스 UROP** · 학부 연구 프로그램 참여
+- `2024.09 ~ 2026.08` **IT 연합동아리 TAVE** · 데이터 분석 프로젝트 참여
+
+<details>
+<summary><strong>기타 프로젝트 및 대외활동</strong></summary>
+
+- `2025` **CertFinder** · 전공과 관심 직무에 따른 자격증 추천 앱·웹 개발, 캡스톤디자인 두 학기 A+
+- `2025` **텍스트 마이닝** · URL 특징 기반 악성 URL 분류 모델 및 대시보드 구현
+- `2025` **홍익대학교 창의적 종합설계 경진대회** · 학부 연구 프로젝트 출전
+- `2025.06 ~ 2025.07` **CJ대한통운 최적화 공모전** 참여
+- `2025.03 ~ 2025.05` **커넥팅 팅구단 2기** · 대학생 서포터즈
+- `2025.02 ~ 2025.07` **TAVE 회계부** · 운영진
+- `2024.03 ~ 2026.04` **ALPHA** · IT·산업공학 학술동아리
+- `2022.05 ~ 2022.11` **NH농협** · 대학생 홍보대사
+- `2019` **학과 학생회** · 1학년 과대표
+- **통계데이터 공모전** · 주거불안지수 모델링 및 정책 제안
+
+</details>
+
+## Research Presentations & Competitions
+
+- `2026.07` **카카오 FIN:NECT AI 공모전** · 디딤 예선 발표
+- `2026.06` **한국보건정보통계학회 춘계학술대회** · 연속혈당 변동성 연구 초록 참여
+- `2026.06` **KSPHM–KIMM 기계 데이터 챌린지** · 예선 **48팀 중 17위**
+- `2026.05` **MixUp AI Hackathon Track 2** · 팀 최종 **4위**
+- `2026` **AI-BIO Collaborative Research Day** · CGM 기반 저혈당 위험군 정의와 패턴 분석 발표
+- `2022` **NH콕서포터즈 아이디어 공모전** · 쌀 소비 촉진 방안 제안, **장려상**
+
+## Certifications
+
+- **자격 취득** · SQLD (2024) · ADsP (2022) · 투자자산운용사 (2022) · 컴퓨터활용능력 1급 (2020)
+- **필기 합격** · 빅데이터분석기사 (2026.04) · 정보처리기사 (2025.03)
