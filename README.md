@@ -75,7 +75,7 @@
   4채널 진동 신호의 시간·주파수 특징 추출 및 열화 경로 기반 잔여수명 예측 모델 구현.
 
 - **[SURF 사용자 행동 분석](https://github.com/0minss/SURF-Product-Analytics)** · [이벤트 설계](https://github.com/0minss/SURF-Product-Analytics/blob/main/docs/event_taxonomy.md)  
-  TAVE Makers 커뮤니티 앱의 이벤트 로그 설계 및 지표 기준 수립.  
+  [App Store](https://apps.apple.com/kr/app/id6764607013)·[Google Play](https://play.google.com/store/apps/details?id=site.tavesurf.mobile)에 정식 출시된 앱의 이벤트 로그 설계 및 지표 기준 수립.  
   Amplitude 데이터 수집·정제 파이프라인과 Streamlit 관리자 대시보드 구현.
 
 - **[어디아파? · 메디럭스 × TAVE 해커톤](https://github.com/0minss/Medilux-TAVE-Hospital-Finder)** · [52초 시연](https://github.com/0minss/Medilux-TAVE-Hospital-Finder/blob/main/materials/demo.mp4)  
@@ -90,7 +90,7 @@
 ## Activities & Internships
 
 - `2026.08` **고려대학교 B-ONE Lab** · 의료 AI 연구 인턴 시작
-- `2025.09 ~ 2026.08` **TAVE Makers** · 커뮤니티 앱 SURF의 이벤트 로그 설계 및 사용자 행동 분석
+- `2025.09 ~ 2026.08` **TAVE Makers** · 앱스토어 출시 앱 SURF의 이벤트 로그 설계 및 사용자 행동 분석
 - `2025.04 ~ 2026.06` **홍익대학교 바이오헬스 UROP** · 학부 연구 프로그램 참여
 - `2024.09 ~ 2026.08` **IT 연합동아리 TAVE** · 데이터 분석 프로젝트 참여
 
